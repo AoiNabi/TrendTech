@@ -1,0 +1,19 @@
+{
+    "modelo": "XGBoost",
+    "variables": [
+        "precio",
+        "rating",
+        "sentimiento",
+        "stock",
+        "categoria_enc",
+        "marca_enc",
+        "segmento_enc"
+    ],
+    "n_estimators": 200,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "train_size": 1600,
+    "test_size": 400,
+    "rmse": 6.6603820812941485,
+    "r2": 0.9483799156497481
+}
